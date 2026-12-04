@@ -18,7 +18,7 @@ The user keeps the document open in the Nubint editor next to this conversation.
 
 ## 3. Read only what you need
 
-`read_document` with `documentId`: a short document comes back whole; a long one comes back as a section map (id · heading · size). Then read sections by id (`sections: ["S4", "S5"]`) or find passages by meaning (`query`). No credits.
+`read_document` with `documentId`: a short document comes back whole; a long one comes back as a section map (id · heading · size). Then read sections by id (`sections: ["S4", "S5"]`) or find passages by meaning (`query`). Does not count toward plan limits.
 
 ## 4. Write the new text and propose it
 
@@ -27,6 +27,6 @@ You write the new text yourself. `edit_document` takes `documentId` and `edits` 
 - `find` — text copied exactly from what `read_document` returned, long enough to occur once (a whole paragraph or a heading line is the usual unit). `insert_after` with an empty `find` adds at the end.
 - `text` — the new Markdown (empty for `delete`).
 
-Keep the passage's `[n]` citation marks where they belong — Nubint carries those citations over. Do not add new `[n]` marks: new papers cannot be cited this way. No credits.
+Keep the passage's `[n]` citation marks where they belong — Nubint carries those citations over. Do not add new `[n]` marks: new papers cannot be cited this way. Does not count toward plan limits.
 
 The result has one line per edit, proposed or refused with the reason. Fix a refused edit (usually `find` not copied exactly) and send it again. Then tell the user in one line what you suggested and remind them to accept or reject it in the editor.

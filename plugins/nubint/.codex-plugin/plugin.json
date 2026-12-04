@@ -1,15 +1,15 @@
 {
   "name": "nubint",
-  "version": "0.2.0",
-  "description": "Review manuscripts, verify references, find real papers, write cited literature reviews and edit Nubint documents side by side with Nubint.",
+  "version": "0.3.0",
+  "description": "Review academic manuscripts with Nubint's review engine — verify references, check citations against claims, run peer review — and edit Nubint documents side by side.",
   "author": {
     "name": "Nubint Inc."
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Nubint",
-    "shortDescription": "Research writing: review manuscripts, verify references, find papers, edit documents.",
-    "longDescription": "Nubint is an AI research-writing workspace with a scholarly paper index. Check that every reference is real, run peer review and claim-credibility reviews on a manuscript, search and save real papers, write a cited literature review, and propose edits to a document open in the Nubint editor.",
+    "shortDescription": "Academic writing review: verify references, check citations, peer review, edit documents.",
+    "longDescription": "Nubint is an AI reviewer for academic writing. Draft and research in your AI app, then check what you wrote with Nubint's review engine: verify that every reference is real, check that citations support their claims, run peer review, source-quality, proofreading, tone and AI-writing reviews, and propose edits to a document open in the Nubint editor.",
     "developerName": "Nubint Inc.",
     "category": "Productivity",
     "capabilities": [
@@ -17,7 +17,7 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Connect to Nubint in a dedicated task, check the connection and my plan, and introduce what Nubint can do for my research writing."
+      "Connect to Nubint in a dedicated task, check the connection and my plan, and introduce how Nubint can review my academic writing."
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
