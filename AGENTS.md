@@ -49,7 +49,7 @@ Nubint uses OAuth in the browser. Start the host's connection flow for this plug
 Before going further, require evidence of BOTH:
 
 - authentication succeeded for this plugin's `nubint` server (the host's authorization result or connection status), and
-- the host discovered the server's tools (for example `get_credits`, `search_papers` are listed).
+- the host discovered the server's tools (for example `get_credits`, `start_review` are listed).
 
 Then call `get_credits` once: it costs nothing and confirms the account and plan. A login page opening, or the user saying "done", is not evidence. If anything is still pending, report "installed; connection pending" with the remaining step — do not report success.
 
@@ -59,11 +59,11 @@ If the user asked to set up a new task or conversation, read `interface.defaultP
 
 ## 5. Report
 
-Report only what you observed: installed version, connection and plan state, and any step the user still has to do. Do not create documents or reviews, and do not spend credits as part of installation.
+Report only what you observed: installed version, connection and plan state, and any step the user still has to do. Do not create documents or reviews, and do not start any review as part of installation.
 
-## Plans and credits
+## Plans and limits
 
-Every tool needs the Starter plan or above. On the Free plan the connection works, and every tool — `get_credits` included — answers with a plan notice; that notice still shows the account is connected. Searching papers and the library, saving a manuscript, listing, reading and editing documents and reference verification use no credits. Reviews, AI-writing detection, source quality and literature reviews spend credits. An error about plan, credits or rate limits is written for the user — relay it as it is.
+Every tool needs the Plus plan or above. On the Free plan the connection works, and every tool — `get_credits` included — answers with a plan notice; that notice still shows the account is connected. Saving a manuscript, listing, reading and editing documents and reference verification do not count toward plan limits. Each review uses the manuscript's words from the plan's monthly AI Paper Review words. An error about the plan, its limits or rate limits is written for the user — relay it as it is.
 
 ## Troubleshooting
 

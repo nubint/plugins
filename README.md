@@ -1,10 +1,10 @@
 # Nubint plugins
 
-Use [Nubint](https://nubint.ai) — an AI research-writing workspace with a scholarly paper index — from **Codex** and **Claude Code**.
+Use [Nubint](https://nubint.ai) — an AI reviewer for academic writing — from **Codex** and **Claude Code**. Draft and research in your AI app; check what you wrote with Nubint's review engine.
 
 - Verify that every reference in your manuscript is a real paper
-- Run peer review, claim-credibility, source-quality and proofreading reviews
-- Find and save real papers, and run a cited literature review
+- Check that citations support the claims they are attached to
+- Run peer review, source-quality, proofreading, tone and AI-writing reviews
 - Propose edits to a document open in the Nubint editor — you accept or reject each one
 
 ## Install
@@ -26,7 +26,9 @@ Then sign in to Nubint when the app asks (OAuth).
 
 ## Plans
 
-Every tool needs the Starter plan or above — on the Free plan you can connect, and each tool answers with a plan notice. Paper and library search, saving manuscripts, reading and editing your documents and reference verification use no credits. Reviews, AI-writing detection, source quality and literature reviews use credits.
+Every tool needs the Plus plan or above — on the Free plan you can connect, and each tool answers with a plan notice. Saving manuscripts, reading and editing your documents and reference verification do not count toward plan limits. Each review uses the manuscript's words from your plan's monthly AI Paper Review words.
+
+The plugin reviews your writing. Paper search and your Nubint library are in the Nubint app.
 
 ## Contents
 

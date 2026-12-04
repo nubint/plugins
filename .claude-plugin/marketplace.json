@@ -6,8 +6,8 @@
     {
       "name": "nubint",
       "source": "./plugins/nubint",
-      "description": "Review manuscripts, verify references, find real papers, write cited literature reviews and edit Nubint documents side by side.",
-      "version": "0.2.0",
+      "description": "Review academic manuscripts with Nubint's review engine — verify references, check citations against claims, run peer review — and edit Nubint documents side by side.",
+      "version": "0.3.0",
       "category": "productivity"
     }
   ]

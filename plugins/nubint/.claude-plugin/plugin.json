@@ -1,9 +1,9 @@
 {
   "name": "nubint",
-  "version": "0.2.0",
-  "description": "Review manuscripts, verify references, find real papers, write cited literature reviews and edit Nubint documents side by side with Nubint.",
+  "version": "0.3.0",
+  "description": "Review academic manuscripts with Nubint's review engine — verify references, check citations against claims, run peer review — and edit Nubint documents side by side.",
   "author": { "name": "Nubint Inc.", "url": "https://nubint.ai" },
   "homepage": "https://nubint.ai",
   "repository": "https://github.com/nubint/plugins",
-  "keywords": ["research", "academic-writing", "peer-review", "citations", "literature-review"]
+  "keywords": ["research", "academic-writing", "peer-review", "citations", "manuscript-review"]
 }
